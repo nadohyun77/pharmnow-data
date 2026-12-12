@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "fetched_at": "2026-12-12T18:31:46+09:00",
+  "sample": false,
+  "sha256": "10308759275a4f45f37b358c3b566d5c03330ab695318e5a8151ea5e662e3cfd",
+  "bytes": 2538914,
+  "counts": {
+    "pharmacies": 25081,
+    "stores": 39105,
+    "er": 530
+  },
+  "report": {
+    "nmc_total": 25414,
+    "dropped_bad_coord": 0,
+    "dropped_no_hours": 81,
+    "dropped_duplicate": 0,
+    "merged_same_place": 58,
+    "removed_closed": 194,
+    "closed_suspect": 40,
+    "paused": 1,
+    "hira_confirmed": 24466,
+    "hira_conflict": 353,
+    "hira_unmatched": 262,
+    "night_matched": 93,
+    "night_unmatched": 5,
+    "duty_matched": 17,
+    "duty_unmatched": 3,
+    "hours_conflict": 26,
+    "holiday_blank": 18749,
+    "no_phone": 216,
+    "grades": {
+      "1": 93,
+      "2": 24352,
+      "3": 636
+    },
+    "stores": 39105,
+    "er": 530,
+    "holidays": 46,
+    "hira_rows": 25852,
+    "localdata_rows": 70866,
+    "holiday_blank_ratio": 0.7475
+  }
+}
